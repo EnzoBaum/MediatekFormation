@@ -3,7 +3,7 @@
 La partie back-office du site, développé avec Symfony 6.4, permet d'administrer les formations, les playlists et les catégories présentent sur la partie front-office du site.<br>
 Le readme de la partie front-office est disponible à l'adresse suivante (dans le README) : https://github.com/CNED-SLAM/mediatekformation<br>
 ## Les différentes pages
-Voici les 10 pages du site.
+Voici les 10 pages du site. (https://mediatekformation.wuaze.com/)
 ### Page 1 : l'authentification
 Cette page est accessible en ajoutant "/login" dans l'URL du site et présente un formulaire pour accéder à la partie front-office du site.<br>
 Le formulaire attend de recevoir un "Login" et un "Mot de passe" valide dans leurs champs respectifs et un bouton "Se connecter" permet de se connecter.<br>
